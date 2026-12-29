@@ -1,0 +1,17 @@
+name: AstraLifesteal
+version: 1.0.0
+main: com.astra.lifesteal.AstraLifesteal
+api-version: '1.21'
+description: Complete Lifesteal SMP plugin for Paper servers.
+commands:
+  hearts:
+    description: View your current or another player's hearts.
+    usage: /hearts [player]
+  heart:
+    description: Admin management for Astra Lifesteal.
+    usage: /heart <give|remove|set|reload> [player] [amount]
+    permission: astralifesteal.admin
+permissions:
+  astralifesteal.admin:
+    description: Allows access to /heart admin commands.
+    default: op
